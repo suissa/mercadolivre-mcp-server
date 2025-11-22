@@ -1,0 +1,28 @@
+{
+  "mcpServers": {
+    "mercadolivre": {
+      "command": "node",
+      "args": [
+        "C:/Users/SeuUsuario/projetos/magalu-mcp-server/dist/index.js"
+      ],
+      "env": {
+        "MCP_MODE": "stdio",
+        "ML_CLIENT_ID": "seu_client_id_aqui",
+        "ML_CLIENT_SECRET": "seu_client_secret_aqui",
+        "ML_ACCESS_TOKEN": "seu_access_token_aqui",
+        "ML_REFRESH_TOKEN": "seu_refresh_token_aqui"
+      },
+      "disabled": false,
+      "autoApprove": [
+        "search_products",
+        "get_product",
+        "get_user_products",
+        "get_seller_orders",
+        "get_order",
+        "get_received_questions",
+        "get_shipment",
+        "get_user_visits"
+      ]
+    }
+  }
+}
